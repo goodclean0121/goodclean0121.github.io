@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.goodclean0121.app",
+    "sha256_cert_fingerprints": ["8B:69:C1:4E:80:9C:A7:BC:AC:BA:D0:02:EB:88:FF:F6:19:C4:42:1E:0B:DF:88:6B:E9:A7:62:94:22:08:0F:18"]
+  }
+}]
